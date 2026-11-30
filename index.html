@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#2f6fed" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<title>영민이의 한국어</title>
+<link rel="icon" href="data:," />
+<link rel="manifest" href="manifest.json" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar"><h1>영민이의 한국어 <span id="sync" style="float:right;font-size:12px;font-weight:500"></span></h1></header>
+  <main id="view" class="view"></main>
+  <nav class="tabbar">
+    <button data-tab="home" class="on">홈</button>
+    <button data-tab="study">학습</button>
+    <button data-tab="test">테스트</button>
+    <button data-tab="wrong">오답</button>
+    <button data-tab="stats">기록</button>
+    <button data-tab="settings">설정</button>
+  </nav>
+  <script src="app.js"></script>
+  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "영민이의 한국어",
+  "short_name": "한국어",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#2f6fed",
+  "lang": "ko"
+}
